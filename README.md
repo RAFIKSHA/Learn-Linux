@@ -1,12 +1,10 @@
-# 🚀 Linux Complete Practical Guide
+# 🚀 Linux Practical Guide (Basic to Intermediate)
 
-## From Absolute Beginner to Intermediate
+## Hands-On Commands for Students
 
 ---
 
-# Lab 1: Opening the Terminal
-
-First command:
+# Lab 1: Open Terminal & First Command
 
 ```bash
 echo "Hello Linux"
@@ -18,47 +16,29 @@ Output:
 Hello Linux
 ```
 
-Congratulations 🎉 You executed your first Linux command.
-
 ---
 
-# Lab 2: Know Your System
+# Lab 2: System Information
 
-## Who am I?
+## Current User
 
 ```bash
 whoami
 ```
 
-Output:
-
-```text
-rafik
-```
-
-Shows the current logged-in user.
-
 ---
 
-## Current Directory
+## Current Location
 
 ```bash
 pwd
 ```
 
-Output:
+Example:
 
 ```text
-/home/rafik
+/home/student
 ```
-
-Meaning:
-
-```text
-Print Working Directory
-```
-
-Shows your current location.
 
 ---
 
@@ -68,11 +48,9 @@ Shows your current location.
 uname -a
 ```
 
-Shows Linux kernel information.
-
 ---
 
-# Lab 3: Exploring Files and Folders
+# Lab 3: List Files & Folders
 
 ## List Files
 
@@ -82,7 +60,7 @@ ls
 
 ---
 
-## Detailed List
+## Detailed View
 
 ```bash
 ls -l
@@ -96,98 +74,111 @@ ls -l
 ls -la
 ```
 
-Files beginning with `.` are hidden.
-
-Example:
-
-```text
-.bashrc
-.profile
-```
-
 ---
 
-# Lab 4: Create Your First Project
+# Lab 4: Create Directories
 
-Create a training folder:
+## Single Directory
 
 ```bash
 mkdir Linux_Practice
 ```
 
-Check:
+---
+
+## Multiple Directories
 
 ```bash
-ls
+mkdir Python SQL Linux
 ```
 
 Output:
 
 ```text
-Linux_Practice
+Python/
+SQL/
+Linux/
 ```
 
 ---
 
-## Enter Folder
+## Enter Directory
 
 ```bash
 cd Linux_Practice
 ```
 
-Check location:
+---
+
+## Go Back
 
 ```bash
-pwd
-```
-
-Output:
-
-```text
-/home/user/Linux_Practice
+cd ..
 ```
 
 ---
 
-# Lab 5: Working with Files
+## Home Directory
 
-## Create File
+```bash
+cd ~
+```
+
+---
+
+# Lab 5: Create Files
+
+## Single File
 
 ```bash
 touch notes.txt
 ```
 
-Check:
-
-```bash
-ls
-```
-
-Output:
-
-```text
-notes.txt
-```
-
 ---
 
-## Create Multiple Files
+## Multiple Files
 
 ```bash
 touch file1.txt file2.txt file3.txt
 ```
 
-Check:
+Output:
 
-```bash
-ls
+```text
+file1.txt
+file2.txt
+file3.txt
 ```
 
 ---
 
-# Lab 6: Write Data into Files
+## Multiple Python Files
 
-## Create Content
+```bash
+touch main.py app.py test.py
+```
+
+Output:
+
+```text
+main.py
+app.py
+test.py
+```
+
+---
+
+## Multiple Different Files
+
+```bash
+touch data.csv report.txt script.py
+```
+
+---
+
+# Lab 6: Write Data to File
+
+## Single Line
 
 ```bash
 echo "Linux Commands" > notes.txt
@@ -195,27 +186,15 @@ echo "Linux Commands" > notes.txt
 
 ---
 
-## View Content
-
-```bash
-cat notes.txt
-```
-
-Output:
-
-```text
-Linux Commands
-```
-
----
-
-## Add More Content
+## Append Data
 
 ```bash
 echo "File Management" >> notes.txt
 ```
 
-View again:
+---
+
+## View File
 
 ```bash
 cat notes.txt
@@ -230,12 +209,65 @@ File Management
 
 ---
 
-# Lab 7: Copy and Move Files
+# Lab 7: Create Python File Using cat
 
-## Copy File
+This is one of the most practical methods.
+
+## Create Python File
 
 ```bash
-cp notes.txt backup.txt
+cat > hello.py
+```
+
+Now type:
+
+```python
+print("Hello Python")
+print("Linux Practical")
+```
+
+Save:
+
+```text
+CTRL + D
+```
+
+---
+
+## Check File
+
+```bash
+cat hello.py
+```
+
+Output:
+
+```python
+print("Hello Python")
+print("Linux Practical")
+```
+
+---
+
+## Run Python File
+
+```bash
+python3 hello.py
+```
+
+Output:
+
+```text
+Hello Python
+Linux Practical
+```
+
+---
+
+# Lab 8: Create Multiple Python Files
+
+```bash
+touch student.py teacher.py marks.py
 ```
 
 Check:
@@ -247,71 +279,80 @@ ls
 Output:
 
 ```text
-backup.txt
-notes.txt
+student.py
+teacher.py
+marks.py
 ```
 
 ---
 
-## Rename File
+# Lab 9: Copy Files
 
 ```bash
-mv backup.txt old_notes.txt
-```
-
-Check:
-
-```bash
-ls
+cp notes.txt backup.txt
 ```
 
 ---
 
-## Move File
-
-Create folder:
+## Copy Multiple Files
 
 ```bash
-mkdir documents
-```
-
-Move file:
-
-```bash
-mv old_notes.txt documents/
+cp file1.txt file2.txt Linux/
 ```
 
 ---
 
-# Lab 8: Delete Files
-
-Delete file:
+# Lab 10: Rename Files
 
 ```bash
-rm file1.txt
+mv notes.txt linux_notes.txt
 ```
 
 ---
 
-Delete multiple files:
+# Lab 11: Move Files
 
 ```bash
-rm file2.txt file3.txt
+mv linux_notes.txt Python/
 ```
 
 ---
 
-Delete folder:
+# Lab 12: Delete Files
 
 ```bash
-rmdir documents
+rm backup.txt
 ```
-
-Folder must be empty.
 
 ---
 
-# Lab 9: Reading Large Files
+## Delete Multiple Files
+
+```bash
+rm file1.txt file2.txt
+```
+
+---
+
+# Lab 13: Delete Directory
+
+Empty directory:
+
+```bash
+rmdir SQL
+```
+
+---
+
+Directory with files:
+
+```bash
+rm -r Python
+```
+
+---
+
+# Lab 14: Search Inside Files
 
 Create file:
 
@@ -328,43 +369,15 @@ Amit
 Rohit
 ```
 
-Press:
+Save:
 
 ```text
 CTRL + D
 ```
 
-to save.
-
 ---
 
-View:
-
-```bash
-cat students.txt
-```
-
----
-
-First lines:
-
-```bash
-head students.txt
-```
-
----
-
-Last lines:
-
-```bash
-tail students.txt
-```
-
----
-
-# Lab 10: Searching
-
-Search text:
+Search:
 
 ```bash
 grep "Rahul" students.txt
@@ -378,7 +391,7 @@ Rahul
 
 ---
 
-Ignore case:
+Ignore Case:
 
 ```bash
 grep -i "rahul" students.txt
@@ -386,18 +399,20 @@ grep -i "rahul" students.txt
 
 ---
 
-# Lab 11: Find Files
+# Lab 15: Find Files
 
-Find file:
+Find specific file:
 
 ```bash
-find . -name notes.txt
+find . -name hello.py
 ```
 
-Output:
+---
 
-```text
-./notes.txt
+Find all Python files:
+
+```bash
+find . -name "*.py"
 ```
 
 ---
@@ -410,7 +425,7 @@ find . -name "*.txt"
 
 ---
 
-# Lab 12: File Permissions
+# Lab 16: File Permissions
 
 Check permissions:
 
@@ -418,13 +433,11 @@ Check permissions:
 ls -l
 ```
 
-Output:
+Example:
 
 ```text
 -rw-r--r--
 ```
-
----
 
 Meaning:
 
@@ -439,46 +452,22 @@ x = Execute
 Give execute permission:
 
 ```bash
-chmod +x notes.txt
-```
-
-Check:
-
-```bash
-ls -l
+chmod +x hello.py
 ```
 
 ---
 
-# Lab 13: Users and Groups
-
-Current user:
+Remove write permission:
 
 ```bash
-whoami
+chmod -w hello.py
 ```
 
 ---
 
-Logged-in users:
+# Lab 17: Process Management
 
-```bash
-who
-```
-
----
-
-User ID:
-
-```bash
-id
-```
-
----
-
-# Lab 14: Process Management
-
-Show running processes:
+Show processes:
 
 ```bash
 ps
@@ -494,7 +483,7 @@ ps aux
 
 ---
 
-Real-time monitoring:
+Live monitoring:
 
 ```bash
 top
@@ -508,9 +497,9 @@ q
 
 ---
 
-# Lab 15: Networking
+# Lab 18: Networking
 
-Check IP:
+Check IP Address:
 
 ```bash
 ip addr
@@ -518,7 +507,7 @@ ip addr
 
 ---
 
-Internet test:
+Check Internet:
 
 ```bash
 ping google.com
@@ -532,7 +521,7 @@ CTRL + C
 
 ---
 
-Host IP:
+Show System IP:
 
 ```bash
 hostname -I
@@ -540,9 +529,9 @@ hostname -I
 
 ---
 
-# Lab 16: Disk Usage
+# Lab 19: Storage Information
 
-Storage information:
+Disk Usage:
 
 ```bash
 df -h
@@ -550,7 +539,7 @@ df -h
 
 ---
 
-Folder size:
+Folder Size:
 
 ```bash
 du -sh .
@@ -558,9 +547,9 @@ du -sh .
 
 ---
 
-# Lab 17: Package Management (Ubuntu)
+# Lab 20: Package Management
 
-Update repositories:
+Update Packages:
 
 ```bash
 sudo apt update
@@ -568,7 +557,7 @@ sudo apt update
 
 ---
 
-Upgrade packages:
+Upgrade Packages:
 
 ```bash
 sudo apt upgrade
@@ -592,9 +581,9 @@ git --version
 
 ---
 
-# Lab 18: Compression
+# Lab 21: Compression
 
-Create zip:
+Create ZIP:
 
 ```bash
 zip project.zip *.txt
@@ -602,7 +591,7 @@ zip project.zip *.txt
 
 ---
 
-Extract:
+Extract ZIP:
 
 ```bash
 unzip project.zip
@@ -610,7 +599,7 @@ unzip project.zip
 
 ---
 
-Create tar archive:
+Create TAR:
 
 ```bash
 tar -cvf backup.tar *.txt
@@ -618,7 +607,7 @@ tar -cvf backup.tar *.txt
 
 ---
 
-Extract:
+Extract TAR:
 
 ```bash
 tar -xvf backup.tar
@@ -626,101 +615,96 @@ tar -xvf backup.tar
 
 ---
 
-# Lab 19: Pipes
+# Lab 22: Pipes
 
-Linux's most powerful feature.
-
-Example:
+List Python Files:
 
 ```bash
-ls | grep txt
-```
-
-Meaning:
-
-```text
-Output of ls
-becomes input of grep
+ls | grep py
 ```
 
 ---
 
-Count files:
+Count Files:
 
 ```bash
 ls | wc -l
 ```
 
-Output:
+---
 
-```text
-5
+# Mini Project
+
+## Create Project
+
+```bash
+mkdir Student_Project
+
+cd Student_Project
 ```
 
 ---
 
-# Lab 20: Complete Mini Project
-
-Create project:
+## Create Multiple Files
 
 ```bash
-mkdir Student_Project
-cd Student_Project
+touch students.txt marks.txt report.txt
 ```
 
-Create files:
+---
+
+## Create Python Program
 
 ```bash
-touch students.txt marks.txt
+cat > calculator.py
 ```
 
-Add data:
+Type:
+
+```python
+a = int(input("Enter First Number: "))
+b = int(input("Enter Second Number: "))
+
+print("Addition =", a+b)
+print("Subtraction =", a-b)
+print("Multiplication =", a*b)
+print("Division =", a/b)
+```
+
+Save:
+
+```text
+CTRL + D
+```
+
+---
+
+Run:
 
 ```bash
-echo "Rahul" > students.txt
-echo "Priya" >> students.txt
-echo "Amit" >> students.txt
+python3 calculator.py
 ```
 
-View:
+---
 
-```bash
-cat students.txt
-```
-
-Search:
-
-```bash
-grep "Rahul" students.txt
-```
-
-Copy:
-
-```bash
-cp students.txt backup.txt
-```
-
-Check permissions:
-
-```bash
-ls -l
-```
-
-Compress:
-
-```bash
-zip project.zip *.txt
-```
-
-Check files:
+## Check Files
 
 ```bash
 ls
 ```
 
+Output:
+
+```text
+calculator.py
+students.txt
+marks.txt
+report.txt
+```
+
 ---
 
-# Most Important Commands for Interviews
+# Most Important Commands
 
 ```bash
 pwd
@@ -737,23 +721,23 @@ find
 chmod
 ps
 top
-kill
 ping
 ip addr
 df
 du
 zip
 tar
+python3
 ```
 
-# Learning Roadmap
+# Linux Learning Roadmap
 
 ```text
 Linux Basics
       ↓
 Files & Directories
       ↓
-Permissions
+File Permissions
       ↓
 Processes
       ↓
@@ -761,13 +745,15 @@ Networking
       ↓
 Package Management
       ↓
+Python on Linux
+      ↓
 Shell Scripting
       ↓
-Git & Linux
+Git
       ↓
 Docker
       ↓
-Cloud & DevOps
+AWS & DevOps
 ```
 
-This practical sequence is ideal for a **2–3 hour Linux masterclass** where students execute every command and learn Linux through hands-on practice.
+This flow is ideal for a **2–3 hour classroom session**, covering file management, Python file creation, multiple file handling, permissions, networking, and essential Linux commands used in real-world development environments.
